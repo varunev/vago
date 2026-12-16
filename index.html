@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>For My Gom 🍓💗</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap");
+      :root {
+        --pink: #ff6fae;
+        --cream: #fff0f6;
+        --bg: #080611;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(ellipse at top, #25102c, #080611 65%);
+        color: #fff;
+        font-family: "DM Sans", sans-serif;
+        overflow-x: hidden;
+      }
+      section {
+        min-height: 100vh;
+        padding: 70px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+      }
+      .card {
+        max-width: 680px;
+        width: 100%;
+        padding: 34px 26px;
+        border: 1px solid #ff8fbd55;
+        border-radius: 26px;
+        background: #ffffff0b;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 50px #ff4f9b18;
+      }
+      h1,
+      h2 {
+        font-family: "Playfair Display", serif;
+      }
+      h1 {
+        font-size: clamp(2.5rem, 8vw, 5rem);
+        margin: 10px 0;
+        color: #ffc2dc;
+      }
+      h2 {
+        font-size: clamp(2rem, 6vw, 3rem);
+        color: #ffc2dc;
+        margin: 0 0 18px;
+      }
+      p {
+        line-height: 1.8;
+        color: #f6dce9;
+      }
+      .tag {
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: #ff9fc7;
+        font-size: 0.75rem;
+      }
+      button {
+        border: 0;
+        border-radius: 30px;
+        padding: 14px 24px;
+        background: linear-gradient(100deg, #ff4f9b, #b45cff);
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+        margin: 8px;
+        box-shadow: 0 8px 25px #ff4f9b44;
+      }
+      button:hover {
+        transform: translateY(-2px);
+      }
+      .hidden {
+        display: none !important;
+      }
+      .heart {
+        position: fixed;
+        bottom: -30px;
+        color: #ff7db5;
+        animation: float 8s linear infinite;
+        pointer-events: none;
+        z-index: 0;
+      }
+      @keyframes float {
+        to {
+          transform: translateY(-110vh) rotate(360deg);
+          opacity: 0;
+        }
+      }
+      .content {
+        position: relative;
+        z-index: 1;
+      }
+      .cake {
+        font-size: 6rem;
+        filter: drop-shadow(0 0 22px #ff8fbd);
+      }
+      .timeline {
+        display: grid;
+        gap: 14px;
+        margin-top: 24px;
+      }
+      .moment {
+        padding: 16px;
+        border: 1px solid #ff8fbd55;
+        border-radius: 16px;
+        background: #ff8fbd0c;
+      }
+      .moment b {
+        color: #ffc2dc;
+      }
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-top: 22px;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin-top: 25px;
+      }
+
+      .photo-grid img {
+        width: 100%;
+        height: 280px;
+        object-fit: contain;
+        background: #100918;
+        border: 1px solid #ff8fbd77;
+        border-radius: 18px;
+        display: block;
+        padding: 5px;
+        transition: transform 0.4s ease;
+      }
+
+      .photo-grid img:hover {
+        transform: scale(1.03);
+      }
+
+      .placeholder {
+        height: 180px;
+        border: 1px dashed #ff8fbd88;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        color: #ffb7d5;
+      }
+      .letter {
+        background: #fff1f5;
+        color: #59263e;
+        border-radius: 8px;
+        padding: 25px;
+        text-align: left;
+        line-height: 1.9;
+        transform: rotate(-1deg);
+      }
+      .letter p {
+        color: #59263e;
+      }
+      .gifts {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+      .gift {
+        font-size: 3rem;
+        background: #ffffff10;
+        border: 1px solid #ff8fbd66;
+        border-radius: 18px;
+        padding: 18px;
+        cursor: pointer;
+      }
+      .small {
+        font-size: 0.8rem;
+        color: #d9b9ca;
+      }
+      footer {
+        padding: 30px;
+        text-align: center;
+        color: #b88ca4;
+      }
+      @media (max-width: 500px) {
+        .photo-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .photo-grid img {
+          height: 350px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hearts"></div>
+    <audio id="bgMusic" preload="auto" loop>
+      <source src="song.mp3" type="audio/mpeg" />
+    </audio>
+    <section id="home">
+      <div class="card content">
+        <div class="tag">A little universe made just for you</div>
+        <div class="cake">🎂</div>
+        <h1>Happy Birthday<br />Gom 🍓💗!!</h1>
+        <p>Dec 26</p>
+        <p>
+          To my favourite person, my sweetest happiness…<br />Today is all about
+          you.
+        </p>
+        <button onclick="start()">Open your surprise ✨</button>
+        <div class="small">Made with love, just for you</div>
+        <div class="small" id="musicStatus">
+          🎵 Tap to start the birthday music
+        </div>
+      </div>
+    </section>
+    <section id="journey">
+      <div class="card content">
+        <div class="tag">Chapter one</div>
+        <h2>Our little journey 💞</h2>
+        <p>Every moment with you becomes a memory I want to keep forever.</p>
+        <div class="timeline">
+          <div class="moment">
+            <b>🌷 The beginning</b><br />The day you became someone special to
+            me.
+          </div>
+          <div class="moment">
+            <b>💗 My favourite moments</b><br />Your smile, your talks, and all
+            our silly little memories.
+          </div>
+          <div class="moment">
+            <b>♾️ The future</b><br />More laughs, more adventures, and more
+            birthdays together.
+          </div>
+        </div>
+        <button onclick="go('gallery')">Next surprise →</button>
+      </div>
+    </section>
+    <section id="gallery">
+      <div class="card content">
+        <div class="tag">Chapter two</div>
+        <h2>My favourite pic 📸</h2>
+        <p>Some beautiful memories of my favourite girl.</p>
+        <div class="photo-grid" id="photos">
+          <img src="assets/photo1.jpg" />
+          <img src="assets/photo2.jpg" />
+          <img src="assets/photo3.jpg" />
+          <img src="assets/photo4.jpg" />
+          <img src="assets/photo5.jpg" />
+          <img src="assets/photo6.jpg" />
+          <img src="assets/photo7.jpg" />
+          <img src="assets/photo8.jpg" />
+          <img src="assets/photo9.jpg" />
+          <img src="assets/photo10.jpg" />
+        </div>
+        <p class="small">love you di venna movale.</p>
+        <button onclick="go('letter')">Read my letter 💌</button>
+      </div>
+    </section>
+    <section id="letter">
+      <div class="card content">
+        <div class="tag">A letter from my heart</div>
+        <h2>For you, Gom 💗</h2>
+        <div class="letter">
+          <p>My dear Gom,</p>
+          <p>
+            Happy Birthday, chelow! I may not have the perfect words to explain
+            how much you mean to me, but I hope you always remember that you are
+            precious to me. Un smile enaku romba special. No matter how far we
+            are, you will always have a special place in my heart.
+          </p>
+          <p>
+            Un life-la inum neriaya happiness, success, and beautiful moments
+            varanum. Un smile epovume ipdiye irukanum. You deserve all the love
+            and all the beautiful things in this world. Sometimes words are not
+            enough to explain how special you are to me. Nee en life-la vanthaku
+            aprm, simple moments koda special-a feel aagudhu. Un koda pesura
+            every little moment-um enaku precious. Today is your day, but
+            honestly, every day feels special because you are in my life. Keep
+            smiling, keep shining, and never forget how much you mean to me.
+          </p>
+          <p>
+            I wish this year brings you endless happiness, good health, success
+            and everything your heart dreams of. Keep smiling, keep shining. I’m
+            always cheering for you.
+          </p>
+          <p>With all my love,<br /><b>Yours ❤️ Varun</b></p>
+        </div>
+        <button onclick="go('gift')">One last surprise 🎁</button>
+      </div>
+    </section>
+    <section id="gift">
+      <div class="card content">
+        <div class="tag">The final surprise</div>
+        <h2>Choose a little gift 🎁</h2>
+        <p>Tap each gift to reveal a wish.</p>
+        <div class="gifts">
+          <button class="gift" onclick="reveal(0)">🎁</button
+          ><button class="gift" onclick="reveal(1)">💝</button
+          ><button class="gift" onclick="reveal(2)">🍓</button>
+        </div>
+        <h2 id="giftText" style="font-size: 1.5rem; margin-top: 25px"></h2>
+        <p>Happy Birthday once again, my Gom! 💗</p>
+        <p>
+          If I could choose one person to make a million more memories with, I
+          would choose you — every single time. ❤️ Unakku naan solla
+          virumburadhu onnu dhaan: nee romba special, Gom. I love you! 🍓💗
+        </p>
+        <button onclick="go('home')">Replay from beginning ↺</button>
+      </div>
+    </section>
+    <footer>Made with ♡ for my Gom 🍓💗</footer>
+    <script>
+      function go(id) {
+        document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+      }
+      function start() {
+        const music = document.getElementById("bgMusic");
+        music.volume = 0.75;
+        music
+          .play()
+          .then(() => {
+            document.getElementById("musicStatus").textContent =
+              "🎵 Playing: Ed Sheeran - Perfect ❤️";
+          })
+          .catch((error) => {
+            document.getElementById("musicStatus").textContent =
+              "Music could not start: " + error.message;
+            console.error("Audio playback error:", error);
+          });
+        go("journey");
+      }
+      const wishes = [
+        "I give my lifetime of smiles and happiness for you 💗",
+        "May every dream of yours come true ✨",
+        "One tight hug, a million kisses, and endless love 🍓",
+      ];
+      function reveal(i) {
+        document.getElementById("giftText").textContent = wishes[i];
+      }
+      for (let i = 0; i < 24; i++) {
+        let h = document.createElement("span");
+        h.className = "heart";
+        h.textContent = ["♥", "♡", "💗"][i % 3];
+        h.style.left = Math.random() * 100 + "%";
+        h.style.animationDelay = Math.random() * 8 + "s";
+        h.style.fontSize = 12 + Math.random() * 20 + "px";
+        document.body.appendChild(h);
+      }
+    </script>
+  </body>
+</html>
